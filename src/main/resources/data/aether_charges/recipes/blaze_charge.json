@@ -4,7 +4,7 @@
   "ingredients": [
     { "item": "aether:ambrosium_shard" },
     { "item": "minecraft:gunpowder" },
-    { "tag": "aether_charges:craft_frost_charge" }
+    { "tag": "aether_charges:craft_blaze_charge" }
   ],
-  "result": { "id": "aether_charges:frost_charge", "count": 2 }
+  "result": { "item": "aether_charges:blaze_charge", "count": 2 }
 }

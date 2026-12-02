@@ -61,11 +61,11 @@ public class CrystalBoltEntity extends ThrowableItemProjectile {
     }
 
     @Override
-    protected void defineSynchedData(SynchedEntityData.Builder builder) {
-        super.defineSynchedData(builder);
-        builder.define(DATA_ELEMENT, Element.FIRE.ordinal());
-        builder.define(DATA_FROM_CHARGE, false);
-        builder.define(DATA_EMPOWER, 0);
+    protected void defineSynchedData() {
+        super.defineSynchedData();
+        entityData.define(DATA_ELEMENT, Element.FIRE.ordinal());
+        entityData.define(DATA_FROM_CHARGE, false);
+        entityData.define(DATA_EMPOWER, 0);
     }
 
     public Element element() {
@@ -138,7 +138,7 @@ public class CrystalBoltEntity extends ThrowableItemProjectile {
                         seconds *= Config.CHARGE_IGNITE_MULTIPLIER.get().floatValue();
                     }
                     seconds += 1.0F * empower();
-                    target.igniteForSeconds(Math.min(60.0F, seconds));
+                    target.setSecondsOnFire(Math.round(Math.min(60.0F, seconds)));
                 }
             }
             case THUNDER -> {
@@ -169,7 +169,7 @@ public class CrystalBoltEntity extends ThrowableItemProjectile {
                 target.hurtMarked = true;
                 level().playSound(null, getX(), getY(), getZ(),
                         net.minecraft.sounds.SoundEvent.createVariableRangeEvent(
-                                net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("aether", "entity.zephyr.shoot")),
+                                new net.minecraft.resources.ResourceLocation("aether", "entity.zephyr.shoot")),
                         net.minecraft.sounds.SoundSource.PLAYERS, 0.8F, 1.0F);
             }
             case FROST -> {
@@ -213,7 +213,7 @@ public class CrystalBoltEntity extends ThrowableItemProjectile {
     private net.minecraft.world.damagesource.DamageSource coldDamage() {
         var registry = level().registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.DAMAGE_TYPE);
         var key = net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.DAMAGE_TYPE,
-                net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("aether", "ice_crystal"));
+                new net.minecraft.resources.ResourceLocation("aether", "ice_crystal"));
         return registry.getHolder(key)
                 .<net.minecraft.world.damagesource.DamageSource>map(holder ->
                         new net.minecraft.world.damagesource.DamageSource(holder, this, getOwner()))
@@ -228,7 +228,7 @@ public class CrystalBoltEntity extends ThrowableItemProjectile {
             return;
         }
         if (target.getType() != net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE
-                .get(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("aether", "sun_spirit"))) {
+                .get(new net.minecraft.resources.ResourceLocation("aether", "sun_spirit"))) {
             return;
         }
         try {
@@ -268,7 +268,7 @@ public class CrystalBoltEntity extends ThrowableItemProjectile {
                 case FROST -> "entity.ice_crystal.explode";
             };
             level().playSound(null, getX(), getY(), getZ(),
-                    SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("aether", sound)),
+                    SoundEvent.createVariableRangeEvent(new ResourceLocation("aether", sound)),
                     SoundSource.PLAYERS, 0.7F, 1.0F);
         }
     }

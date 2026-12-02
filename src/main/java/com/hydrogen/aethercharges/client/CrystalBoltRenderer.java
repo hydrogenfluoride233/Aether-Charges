@@ -16,9 +16,9 @@ import net.minecraft.resources.ResourceLocation;
  * looks exactly like the boss's.
  */
 public class CrystalBoltRenderer extends EntityRenderer<CrystalBoltEntity> {
-    private static final ResourceLocation ICE = ResourceLocation.fromNamespaceAndPath("aether", "textures/entity/projectile/crystals/ice_ball.png");
-    private static final ResourceLocation FIRE = ResourceLocation.fromNamespaceAndPath("aether", "textures/entity/projectile/crystals/fire_ball.png");
-    private static final ResourceLocation ELECTRIC = ResourceLocation.fromNamespaceAndPath("aether", "textures/entity/projectile/crystals/electric_ball.png");
+    private static final ResourceLocation ICE = new ResourceLocation("aether", "textures/entity/projectile/crystals/ice_ball.png");
+    private static final ResourceLocation FIRE = new ResourceLocation("aether", "textures/entity/projectile/crystals/fire_ball.png");
+    private static final ResourceLocation ELECTRIC = new ResourceLocation("aether", "textures/entity/projectile/crystals/electric_ball.png");
 
     private final CrystalModel<CrystalBoltEntity> model;
 

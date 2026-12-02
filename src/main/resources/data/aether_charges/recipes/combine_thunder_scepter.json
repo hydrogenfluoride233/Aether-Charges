@@ -15,16 +15,16 @@
   ],
   "output": {
     "count": 1,
-    "id": "aether_charges:thunder_scepter"
+    "item": "aether_charges:thunder_scepter"
   },
   "processing_time": 200,
-  "neoforge:conditions": [
+  "conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "forge:mod_loaded",
       "modid": "deep_aether"
     },
     {
-      "type": "neoforge:mod_loaded",
+      "type": "forge:mod_loaded",
       "modid": "aether_treasure_reforging"
     }
   ]

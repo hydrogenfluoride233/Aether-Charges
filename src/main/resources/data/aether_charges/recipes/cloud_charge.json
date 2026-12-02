@@ -13,12 +13,12 @@
     }
   ],
   "result": {
-    "id": "aether_charges:cloud_charge",
+    "item": "aether_charges:cloud_charge",
     "count": 2
   },
-  "neoforge:conditions": [
+  "conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "forge:mod_loaded",
       "modid": "deep_aether"
     }
   ]

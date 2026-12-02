@@ -16,7 +16,11 @@
           "functions": [
             {
               "function": "minecraft:enchant_randomly",
-              "options": "#aether_charges:scepter_enchants"
+              "enchantments": [
+                "aether_charges:empowerment",
+                "aether_charges:swift",
+                "aether_charges:volley"
+              ]
             }
           ]
         }

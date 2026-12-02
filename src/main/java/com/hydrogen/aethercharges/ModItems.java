@@ -7,38 +7,37 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.registries.DeferredItem;
-import net.neoforged.fml.ModList;
-import net.neoforged.neoforge.registries.DeferredRegister;
+import net.minecraftforge.registries.RegistryObject;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.registries.DeferredRegister;
 
 public final class ModItems {
-    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(AetherCharges.MODID);
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(Registries.ITEM, AetherCharges.MODID);
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, AetherCharges.MODID);
 
-    public static final DeferredItem<Item> FROST_CHARGE = charge("frost_charge", Element.FROST);
-    public static final DeferredItem<Item> BLAZE_CHARGE = charge("blaze_charge", Element.FIRE);
-    public static final DeferredItem<Item> THUNDER_CHARGE = charge("thunder_charge", Element.THUNDER);
-    public static final DeferredItem<Item> CLOUD_CHARGE = charge("cloud_charge", Element.CLOUD);
+    public static final RegistryObject<Item> FROST_CHARGE = charge("frost_charge", Element.FROST);
+    public static final RegistryObject<Item> BLAZE_CHARGE = charge("blaze_charge", Element.FIRE);
+    public static final RegistryObject<Item> THUNDER_CHARGE = charge("thunder_charge", Element.THUNDER);
+    public static final RegistryObject<Item> CLOUD_CHARGE = charge("cloud_charge", Element.CLOUD);
 
-    public static final DeferredItem<Item> FROST_SCEPTER = scepter("frost_scepter", Element.FROST);
-    public static final DeferredItem<Item> BLAZE_SCEPTER = scepter("blaze_scepter", Element.FIRE);
-    public static final DeferredItem<Item> THUNDER_SCEPTER = scepter("thunder_scepter", Element.THUNDER);
-    public static final DeferredItem<Item> CLOUD_SCEPTER = scepter("cloud_scepter", Element.CLOUD);
+    public static final RegistryObject<Item> FROST_SCEPTER = scepter("frost_scepter", Element.FROST);
+    public static final RegistryObject<Item> BLAZE_SCEPTER = scepter("blaze_scepter", Element.FIRE);
+    public static final RegistryObject<Item> THUNDER_SCEPTER = scepter("thunder_scepter", Element.THUNDER);
+    public static final RegistryObject<Item> CLOUD_SCEPTER = scepter("cloud_scepter", Element.CLOUD);
 
     private static boolean deepAetherLoaded() {
         return ModList.get().isLoaded("deep_aether");
     }
 
-    private static DeferredItem<Item> charge(String name, Element element) {
+    private static RegistryObject<Item> charge(String name, Element element) {
         return ITEMS.register(name, () -> new CrystalChargeItem(new Item.Properties().stacksTo(16), element));
     }
 
-    private static DeferredItem<Item> scepter(String name, Element element) {
+    private static RegistryObject<Item> scepter(String name, Element element) {
         return ITEMS.register(name, () -> new CrystalScepterItem(new Item.Properties().stacksTo(1), element));
     }
 
-    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("main", () -> CreativeModeTab.builder()
+    public static final RegistryObject<CreativeModeTab> TAB = TABS.register("main", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.aether_charges"))
             .icon(() -> FROST_CHARGE.get().getDefaultInstance())
             .displayItems((params, output) -> {

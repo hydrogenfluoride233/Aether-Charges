@@ -7,24 +7,24 @@
       "item": "aether:nature_staff"
     },
     {
-      "item": "aether_charges:cloud_charge"
+      "item": "aether_charges:blaze_charge"
     },
     {
-      "item": "deep_aether:squall_plate"
+      "item": "aether_treasure_reforging:pyral_ingot"
     }
   ],
   "output": {
     "count": 1,
-    "id": "aether_charges:cloud_scepter"
+    "item": "aether_charges:blaze_scepter"
   },
   "processing_time": 200,
-  "neoforge:conditions": [
+  "conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "forge:mod_loaded",
       "modid": "deep_aether"
     },
     {
-      "type": "neoforge:mod_loaded",
+      "type": "forge:mod_loaded",
       "modid": "aether_treasure_reforging"
     }
   ]
