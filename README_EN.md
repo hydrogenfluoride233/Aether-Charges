@@ -38,8 +38,8 @@ To read where each item comes from, drop it into the Aether's Book of Lore.
 
 ## Requirements
 
-- Minecraft 1.21.1 / NeoForge 21.1.x
-- The Aether 1.21.1-1.5.x
+- Minecraft 1.20.1 / Forge 47.x
+- The Aether 1.20.1-1.5.x (bundles Curios; no separate install needed)
 
 ## Branches
 
