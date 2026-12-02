@@ -16,7 +16,7 @@
   "lore.item.aether_charges.frost_scepter": "Found deep in the bronze dungeon. No ammunition, only patience: it throws another ice crystal once it has recovered.",
   "lore.item.aether_charges.blaze_scepter": "A treasure of the gold dungeon. The fire crystal is the Sun Spirit's own trick; with this in hand it is yours too.",
   "lore.item.aether_charges.thunder_scepter": "Silver dungeon loot, once the Valkyrie Queen's. In her hands the thunder was a punishment; in yours it is a tool.",
-  "lore.item.aether_charges.cloud_scepter": "Another bronze dungeon find. A flick of the wrist sends a cloud out to shove things aside.",
+  "lore.item.aether_charges.cloud_scepter": "A brass dungeon find. A flick of the wrist sends a cloud out to shove things aside.",
   "aether_charges.configuration.title": "Aether Charges",
   "aether_charges.configuration.section.aether.charges.common.toml": "General",
   "aether_charges.configuration.frost_speed": "Frost charge speed",
