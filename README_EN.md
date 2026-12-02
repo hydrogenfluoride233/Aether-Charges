@@ -41,6 +41,15 @@ To read where each item comes from, drop it into the Aether's Book of Lore.
 - Minecraft 1.21.1 / NeoForge 21.1.x
 - The Aether 1.21.1-1.5.x
 
+## Branches
+
+| Branch | Version |
+|---|---|
+| `neoforge-1.21.1` (default) | Minecraft 1.21.1 / NeoForge |
+| `forge-1.20.1` | Minecraft 1.20.1 / Forge 47 |
+
+Both branches play the same; each builds its own jar.
+
 ## Credits
 
 - [sweetcornna](https://github.com/sweetcornna) — all item icons

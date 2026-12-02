@@ -16,7 +16,7 @@
   "lore.item.aether_charges.frost_scepter": "青铜地牢深处的东西。不用装弹，抬手就能再打出一颗冰结球，只是要等它缓过来。",
   "lore.item.aether_charges.blaze_scepter": "黄金地牢的收藏。滚炎球是烈阳巨灵自己的招式，握着这根权杖，你也能打出一样的火。",
   "lore.item.aether_charges.thunder_scepter": "白银地牢的战利品，女武神女王的旧物。雷球在她手里是刑罚，在你这儿只是工具。",
-  "lore.item.aether_charges.cloud_scepter": "也是青铜地牢的东西。轻轻一抬，一团云就飞出去，把挡路的东西推到一边。",
+  "lore.item.aether_charges.cloud_scepter": "黄铜地牢的东西。轻轻一抬，一团云就飞出去，把挡路的东西推到一边。",
   "aether_charges.configuration.title": "天境射弹",
   "aether_charges.configuration.section.aether.charges.common.toml": "通用设置",
   "aether_charges.configuration.frost_speed": "冰霜弹速度",

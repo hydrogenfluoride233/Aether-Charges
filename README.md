@@ -41,6 +41,15 @@
 - Minecraft 1.21.1 / NeoForge 21.1.x
 - The Aether 1.21.1-1.5.x
 
+## 分支
+
+| 分支 | 版本 |
+|---|---|
+| `neoforge-1.21.1`（默认） | Minecraft 1.21.1 / NeoForge |
+| `forge-1.20.1` | Minecraft 1.20.1 / Forge 47 |
+
+两个分支玩法一致，各自构建、各自出 jar。
+
 ## 致谢
 
 - [sweetcornna](https://github.com/sweetcornna)：全部物品图标
